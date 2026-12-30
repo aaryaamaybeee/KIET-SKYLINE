@@ -1,0 +1,15 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2
+PyJWT>=2.8
+scikit-learn>=1.4
+numpy>=1.26
+# tests
+pytest
+httpx
+python-multipart
+openpyxl
+pypdf
+python-docx
+# optional accuracy upgrade
+# sentence-transformers

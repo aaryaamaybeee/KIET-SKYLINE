@@ -1,0 +1,210 @@
+[
+ {
+  "no": 1,
+  "name": "Block A · Admin Tower",
+  "short": "Block A",
+  "sub": "Admin Tower",
+  "about": "Offices, scholarships & more",
+  "h": 330,
+  "windows": [
+   "Admissions",
+   "Fee structure",
+   "IT administration office"
+  ]
+ },
+ {
+  "no": 2,
+  "name": "Block B · ECE",
+  "short": "Block B",
+  "sub": "ECE",
+  "about": "Electronics & Communication",
+  "h": 280,
+  "windows": [
+   "Courses & syllabus",
+   "Timetable & exams",
+   "Communication labs"
+  ]
+ },
+ {
+  "no": 3,
+  "name": "Block C · CSE",
+  "short": "Block C",
+  "sub": "CSE",
+  "about": "Computer Science & Engineering",
+  "h": 360,
+  "windows": [
+   "Courses & syllabus",
+   "Timetable & exams",
+   "Coding labs & projects"
+  ]
+ },
+ {
+  "no": 4,
+  "name": "Block D · ELCE, EEE",
+  "short": "Block D",
+  "sub": "ELCE, EEE",
+  "about": "ELCE and Electrical Engineering",
+  "h": 300,
+  "windows": [
+   "Courses & syllabus",
+   "Timetable & exams",
+   "Electrical & electronics labs"
+  ]
+ },
+ {
+  "no": 5,
+  "name": "Block E · CS",
+  "short": "Block E",
+  "sub": "CS",
+  "about": "Computer Science",
+  "h": 270,
+  "windows": [
+   "Courses & syllabus",
+   "Timetable & exams",
+   "CS labs"
+  ]
+ },
+ {
+  "no": 6,
+  "name": "KSOP · Pharmacy",
+  "short": "KSOP",
+  "sub": "Pharmacy",
+  "about": "Pharmacy Department",
+  "h": 250,
+  "windows": [
+   "Pharmacy courses",
+   "Timetable & exams",
+   "Lab info"
+  ]
+ },
+ {
+  "no": 7,
+  "name": "Block G · IT, CSIT, Data Security",
+  "short": "Block G",
+  "sub": "IT, CSIT, Data Security",
+  "about": "IT, CSIT and Data Security",
+  "h": 340,
+  "windows": [
+   "Courses & syllabus",
+   "Timetable & exams",
+   "Security labs"
+  ]
+ },
+ {
+  "no": 8,
+  "name": "Block H · AI, ML, DS",
+  "short": "Block H",
+  "sub": "AI, ML, DS",
+  "about": "AI, ML and Data Science",
+  "h": 310,
+  "windows": [
+   "Courses & syllabus",
+   "Timetable & exams",
+   "AI & data labs"
+  ]
+ },
+ {
+  "no": 9,
+  "name": "Clubs · Tech / Non-Tech",
+  "short": "Clubs",
+  "sub": "Tech / Non-Tech",
+  "about": "Events and auditorium",
+  "h": 230,
+  "windows": [
+   "Events",
+   "Recruitment",
+   "Clubs & gallery"
+  ]
+ },
+ {
+  "no": 10,
+  "name": "Management",
+  "short": "Management",
+  "sub": "",
+  "about": "Management studies",
+  "h": 260,
+  "windows": [
+   "Programs & courses",
+   "Timetable & exams",
+   "Faculty & contacts"
+  ]
+ },
+ {
+  "no": 11,
+  "name": "Placement · CRPC",
+  "short": "Placement",
+  "sub": "CRPC",
+  "about": "Placement & recruitment",
+  "h": 400,
+  "windows": [
+   "Placement charts",
+   "Recruiters",
+   "Branch stats"
+  ]
+ },
+ {
+  "no": 12,
+  "name": "Playground",
+  "short": "Playground",
+  "sub": "",
+  "about": "Locations, sports, timings",
+  "h": 120,
+  "windows": [
+   "Locations",
+   "Sports",
+   "Timings"
+  ]
+ },
+ {
+  "no": 13,
+  "name": "MPC",
+  "short": "MPC",
+  "sub": "",
+  "about": "Doctor, shops, games",
+  "h": 200,
+  "windows": [
+   "Doctor schedule",
+   "Availability",
+   "Sports gear"
+  ]
+ },
+ {
+  "no": 14,
+  "name": "Library",
+  "short": "Library",
+  "sub": "",
+  "about": "Timings, rules, e-resources",
+  "h": 290,
+  "windows": [
+   "Library timings",
+   "Rules",
+   "E-resources"
+  ]
+ },
+ {
+  "no": 15,
+  "name": "Hostels",
+  "short": "Hostels",
+  "sub": "",
+  "about": "Fees, timings and menu",
+  "h": 320,
+  "windows": [
+   "Hostel fees",
+   "In / out timings",
+   "Mess menu"
+  ]
+ },
+ {
+  "no": 16,
+  "name": "Entry Gate · Student Portal",
+  "short": "Entry Gate",
+  "sub": "Student Portal",
+  "about": "Student portal sign-in",
+  "h": 170,
+  "windows": [
+   "Login & attendance",
+   "Registered courses",
+   "Fees due"
+  ]
+ }
+]

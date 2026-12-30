@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "b1-about",
+  "agent": "admissions",
+  "building": 0,
+  "window": 0,
+  "title": "Block A · Admin Tower",
+  "keywords": [
+   "admin",
+   "administration",
+   "block a",
+   "office",
+   "scholarship"
+  ],
+  "text": "Block A · Admin Tower covers offices, scholarships & more. Find it on the skyline as building 1.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b1-w1",
+  "agent": "admissions",
+  "building": 0,
+  "window": 0,
+  "title": "Admissions",
+  "keywords": [
+   "admission",
+   "admissions",
+   "apply",
+   "eligibility",
+   "counselling",
+   "process",
+   "dakhila",
+   "प्रवेश"
+  ],
+  "text": "Admissions (Block A · Admin Tower): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Admissions"
+ },
+ {
+  "id": "b1-w2",
+  "agent": "admissions",
+  "building": 0,
+  "window": 1,
+  "title": "Fee structure",
+  "keywords": [
+   "fee",
+   "fees",
+   "tuition",
+   "charges",
+   "kitna",
+   "फीस",
+   "paisa",
+   "cost"
+  ],
+  "text": "Fee structure (Block A · Admin Tower): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Fee structure"
+ },
+ {
+  "id": "b1-w3",
+  "agent": "admissions",
+  "building": 0,
+  "window": 2,
+  "title": "IT administration office",
+  "keywords": [
+   "it office",
+   "administration",
+   "certificate",
+   "bonafide"
+  ],
+  "text": "IT administration office (Block A · Admin Tower): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#IT administration office"
+ },
+ {
+  "id": "b2-about",
+  "agent": "academic",
+  "building": 1,
+  "window": 0,
+  "title": "Block B · ECE",
+  "keywords": [
+   "ece",
+   "electronics",
+   "communication",
+   "block b"
+  ],
+  "text": "Block B · ECE covers electronics & communication. Find it on the skyline as building 2.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b2-w1",
+  "agent": "academic",
+  "building": 1,
+  "window": 0,
+  "title": "Courses & syllabus",
+  "keywords": [
+   "course",
+   "courses",
+   "syllabus",
+   "subjects",
+   "curriculum",
+   "branch",
+   "padhai",
+   "पाठ्यक्रम"
+  ],
+  "text": "Courses & syllabus (Block B · ECE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Courses & syllabus"
+ },
+ {
+  "id": "b2-w2",
+  "agent": "academic",
+  "building": 1,
+  "window": 1,
+  "title": "Timetable & exams",
+  "keywords": [
+   "timetable",
+   "exam",
+   "exams",
+   "schedule",
+   "datesheet",
+   "pariksha",
+   "परीक्षा",
+   "calendar"
+  ],
+  "text": "Timetable & exams (Block B · ECE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timetable & exams"
+ },
+ {
+  "id": "b2-w3",
+  "agent": "academic",
+  "building": 1,
+  "window": 2,
+  "title": "Communication labs",
+  "keywords": [
+   "lab",
+   "labs",
+   "practical"
+  ],
+  "text": "Communication labs (Block B · ECE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Communication labs"
+ },
+ {
+  "id": "b3-about",
+  "agent": "academic",
+  "building": 2,
+  "window": 0,
+  "title": "Block C · CSE",
+  "keywords": [
+   "cse",
+   "computer science",
+   "block c",
+   "coding"
+  ],
+  "text": "Block C · CSE covers computer science & engineering. Find it on the skyline as building 3.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b3-w1",
+  "agent": "academic",
+  "building": 2,
+  "window": 0,
+  "title": "Courses & syllabus",
+  "keywords": [
+   "course",
+   "courses",
+   "syllabus",
+   "subjects",
+   "curriculum",
+   "branch",
+   "padhai",
+   "पाठ्यक्रम"
+  ],
+  "text": "Courses & syllabus (Block C · CSE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Courses & syllabus"
+ },
+ {
+  "id": "b3-w2",
+  "agent": "academic",
+  "building": 2,
+  "window": 1,
+  "title": "Timetable & exams",
+  "keywords": [
+   "timetable",
+   "exam",
+   "exams",
+   "schedule",
+   "datesheet",
+   "pariksha",
+   "परीक्षा",
+   "calendar"
+  ],
+  "text": "Timetable & exams (Block C · CSE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timetable & exams"
+ },
+ {
+  "id": "b3-w3",
+  "agent": "academic",
+  "building": 2,
+  "window": 2,
+  "title": "Coding labs & projects",
+  "keywords": [
+   "lab",
+   "labs",
+   "project",
+   "projects",
+   "coding"
+  ],
+  "text": "Coding labs & projects (Block C · CSE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Coding labs & projects"
+ },
+ {
+  "id": "b4-about",
+  "agent": "academic",
+  "building": 3,
+  "window": 0,
+  "title": "Block D · ELCE, EEE",
+  "keywords": [
+   "elce",
+   "eee",
+   "electrical",
+   "block d"
+  ],
+  "text": "Block D · ELCE, EEE covers elce and electrical engineering. Find it on the skyline as building 4.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b4-w1",
+  "agent": "academic",
+  "building": 3,
+  "window": 0,
+  "title": "Courses & syllabus",
+  "keywords": [
+   "course",
+   "courses",
+   "syllabus",
+   "subjects",
+   "curriculum",
+   "branch",
+   "padhai",
+   "पाठ्यक्रम"
+  ],
+  "text": "Courses & syllabus (Block D · ELCE, EEE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Courses & syllabus"
+ },
+ {
+  "id": "b4-w2",
+  "agent": "academic",
+  "building": 3,
+  "window": 1,
+  "title": "Timetable & exams",
+  "keywords": [
+   "timetable",
+   "exam",
+   "exams",
+   "schedule",
+   "datesheet",
+   "pariksha",
+   "परीक्षा",
+   "calendar"
+  ],
+  "text": "Timetable & exams (Block D · ELCE, EEE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timetable & exams"
+ },
+ {
+  "id": "b4-w3",
+  "agent": "academic",
+  "building": 3,
+  "window": 2,
+  "title": "Electrical & electronics labs",
+  "keywords": [
+   "lab",
+   "labs",
+   "practical"
+  ],
+  "text": "Electrical & electronics labs (Block D · ELCE, EEE): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Electrical & electronics labs"
+ },
+ {
+  "id": "b5-about",
+  "agent": "academic",
+  "building": 4,
+  "window": 0,
+  "title": "Block E · CS",
+  "keywords": [
+   "cs department",
+   "block e"
+  ],
+  "text": "Block E · CS covers computer science. Find it on the skyline as building 5.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b5-w1",
+  "agent": "academic",
+  "building": 4,
+  "window": 0,
+  "title": "Courses & syllabus",
+  "keywords": [
+   "course",
+   "courses",
+   "syllabus",
+   "subjects",
+   "curriculum",
+   "branch",
+   "padhai",
+   "पाठ्यक्रम"
+  ],
+  "text": "Courses & syllabus (Block E · CS): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Courses & syllabus"
+ },
+ {
+  "id": "b5-w2",
+  "agent": "academic",
+  "building": 4,
+  "window": 1,
+  "title": "Timetable & exams",
+  "keywords": [
+   "timetable",
+   "exam",
+   "exams",
+   "schedule",
+   "datesheet",
+   "pariksha",
+   "परीक्षा",
+   "calendar"
+  ],
+  "text": "Timetable & exams (Block E · CS): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timetable & exams"
+ },
+ {
+  "id": "b5-w3",
+  "agent": "academic",
+  "building": 4,
+  "window": 2,
+  "title": "CS labs",
+  "keywords": [
+   "lab",
+   "labs"
+  ],
+  "text": "CS labs (Block E · CS): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#CS labs"
+ },
+ {
+  "id": "b6-about",
+  "agent": "academic",
+  "building": 5,
+  "window": 0,
+  "title": "KSOP · Pharmacy",
+  "keywords": [
+   "pharmacy",
+   "pharma",
+   "ksop",
+   "bpharm"
+  ],
+  "text": "KSOP · Pharmacy covers pharmacy department. Find it on the skyline as building 6.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b6-w1",
+  "agent": "academic",
+  "building": 5,
+  "window": 0,
+  "title": "Pharmacy courses",
+  "keywords": [
+   "course",
+   "courses",
+   "pharmacy"
+  ],
+  "text": "Pharmacy courses (KSOP · Pharmacy): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Pharmacy courses"
+ },
+ {
+  "id": "b6-w2",
+  "agent": "academic",
+  "building": 5,
+  "window": 1,
+  "title": "Timetable & exams",
+  "keywords": [
+   "timetable",
+   "exam",
+   "exams",
+   "schedule",
+   "datesheet",
+   "pariksha",
+   "परीक्षा",
+   "calendar"
+  ],
+  "text": "Timetable & exams (KSOP · Pharmacy): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timetable & exams"
+ },
+ {
+  "id": "b6-w3",
+  "agent": "academic",
+  "building": 5,
+  "window": 2,
+  "title": "Lab info",
+  "keywords": [
+   "lab",
+   "labs"
+  ],
+  "text": "Lab info (KSOP · Pharmacy): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Lab info"
+ },
+ {
+  "id": "b7-about",
+  "agent": "academic",
+  "building": 6,
+  "window": 0,
+  "title": "Block G · IT, CSIT, Data Security",
+  "keywords": [
+   "it department",
+   "csit",
+   "data security",
+   "security",
+   "block g"
+  ],
+  "text": "Block G · IT, CSIT, Data Security covers it, csit and data security. Find it on the skyline as building 7.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b7-w1",
+  "agent": "academic",
+  "building": 6,
+  "window": 0,
+  "title": "Courses & syllabus",
+  "keywords": [
+   "course",
+   "courses",
+   "syllabus",
+   "subjects",
+   "curriculum",
+   "branch",
+   "padhai",
+   "पाठ्यक्रम"
+  ],
+  "text": "Courses & syllabus (Block G · IT, CSIT, Data Security): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Courses & syllabus"
+ },
+ {
+  "id": "b7-w2",
+  "agent": "academic",
+  "building": 6,
+  "window": 1,
+  "title": "Timetable & exams",
+  "keywords": [
+   "timetable",
+   "exam",
+   "exams",
+   "schedule",
+   "datesheet",
+   "pariksha",
+   "परीक्षा",
+   "calendar"
+  ],
+  "text": "Timetable & exams (Block G · IT, CSIT, Data Security): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timetable & exams"
+ },
+ {
+  "id": "b7-w3",
+  "agent": "academic",
+  "building": 6,
+  "window": 2,
+  "title": "Security labs",
+  "keywords": [
+   "lab",
+   "labs",
+   "security"
+  ],
+  "text": "Security labs (Block G · IT, CSIT, Data Security): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Security labs"
+ },
+ {
+  "id": "b8-about",
+  "agent": "academic",
+  "building": 7,
+  "window": 0,
+  "title": "Block H · AI, ML, DS",
+  "keywords": [
+   "ai",
+   "ml",
+   "machine learning",
+   "artificial intelligence",
+   "data science",
+   "ds",
+   "block h"
+  ],
+  "text": "Block H · AI, ML, DS covers ai, ml and data science. Find it on the skyline as building 8.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b8-w1",
+  "agent": "academic",
+  "building": 7,
+  "window": 0,
+  "title": "Courses & syllabus",
+  "keywords": [
+   "course",
+   "courses",
+   "syllabus",
+   "subjects",
+   "curriculum",
+   "branch",
+   "padhai",
+   "पाठ्यक्रम"
+  ],
+  "text": "Courses & syllabus (Block H · AI, ML, DS): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Courses & syllabus"
+ },
+ {
+  "id": "b8-w2",
+  "agent": "academic",
+  "building": 7,
+  "window": 1,
+  "title": "Timetable & exams",
+  "keywords": [
+   "timetable",
+   "exam",
+   "exams",
+   "schedule",
+   "datesheet",
+   "pariksha",
+   "परीक्षा",
+   "calendar"
+  ],
+  "text": "Timetable & exams (Block H · AI, ML, DS): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timetable & exams"
+ },
+ {
+  "id": "b8-w3",
+  "agent": "academic",
+  "building": 7,
+  "window": 2,
+  "title": "AI & data labs",
+  "keywords": [
+   "lab",
+   "labs",
+   "gpu"
+  ],
+  "text": "AI & data labs (Block H · AI, ML, DS): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#AI & data labs"
+ },
+ {
+  "id": "b9-about",
+  "agent": "campus",
+  "building": 8,
+  "window": 0,
+  "title": "Clubs · Tech / Non-Tech",
+  "keywords": [
+   "club",
+   "clubs",
+   "auditorium",
+   "fest",
+   "society"
+  ],
+  "text": "Clubs · Tech / Non-Tech covers events and auditorium. Find it on the skyline as building 9.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b9-w1",
+  "agent": "campus",
+  "building": 8,
+  "window": 0,
+  "title": "Events",
+  "keywords": [
+   "event",
+   "events",
+   "fest",
+   "upcoming"
+  ],
+  "text": "Events (Clubs · Tech / Non-Tech): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Events"
+ },
+ {
+  "id": "b9-w2",
+  "agent": "campus",
+  "building": 8,
+  "window": 1,
+  "title": "Recruitment",
+  "keywords": [
+   "recruitment",
+   "join",
+   "membership",
+   "audition"
+  ],
+  "text": "Recruitment (Clubs · Tech / Non-Tech): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Recruitment"
+ },
+ {
+  "id": "b9-w3",
+  "agent": "campus",
+  "building": 8,
+  "window": 2,
+  "title": "Clubs & gallery",
+  "keywords": [
+   "gallery",
+   "photos",
+   "club",
+   "clubs"
+  ],
+  "text": "Clubs & gallery (Clubs · Tech / Non-Tech): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Clubs & gallery"
+ },
+ {
+  "id": "b10-about",
+  "agent": "academic",
+  "building": 9,
+  "window": 0,
+  "title": "Management",
+  "keywords": [
+   "management",
+   "mba",
+   "bba"
+  ],
+  "text": "Management covers management studies. Find it on the skyline as building 10.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b10-w1",
+  "agent": "academic",
+  "building": 9,
+  "window": 0,
+  "title": "Programs & courses",
+  "keywords": [
+   "program",
+   "programs",
+   "mba",
+   "courses"
+  ],
+  "text": "Programs & courses (Management): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Programs & courses"
+ },
+ {
+  "id": "b10-w2",
+  "agent": "academic",
+  "building": 9,
+  "window": 1,
+  "title": "Timetable & exams",
+  "keywords": [
+   "timetable",
+   "exam",
+   "exams",
+   "schedule",
+   "datesheet",
+   "pariksha",
+   "परीक्षा",
+   "calendar"
+  ],
+  "text": "Timetable & exams (Management): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timetable & exams"
+ },
+ {
+  "id": "b10-w3",
+  "agent": "academic",
+  "building": 9,
+  "window": 2,
+  "title": "Faculty & contacts",
+  "keywords": [
+   "faculty",
+   "professor",
+   "contact",
+   "phone",
+   "email"
+  ],
+  "text": "Faculty & contacts (Management): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Faculty & contacts"
+ },
+ {
+  "id": "b11-about",
+  "agent": "placement",
+  "building": 10,
+  "window": 0,
+  "title": "Placement · CRPC",
+  "keywords": [
+   "placement",
+   "placements",
+   "crpc",
+   "training"
+  ],
+  "text": "Placement · CRPC covers placement & recruitment. Find it on the skyline as building 11.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b11-w1",
+  "agent": "placement",
+  "building": 10,
+  "window": 0,
+  "title": "Placement charts",
+  "keywords": [
+   "placement chart",
+   "placements",
+   "package",
+   "lpa",
+   "salary",
+   "chart",
+   "placement"
+  ],
+  "text": "Placement charts (Placement · CRPC): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Placement charts"
+ },
+ {
+  "id": "b11-w2",
+  "agent": "placement",
+  "building": 10,
+  "window": 1,
+  "title": "Recruiters",
+  "keywords": [
+   "recruiter",
+   "recruiters",
+   "company",
+   "companies",
+   "hiring"
+  ],
+  "text": "Recruiters (Placement · CRPC): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Recruiters"
+ },
+ {
+  "id": "b11-w3",
+  "agent": "placement",
+  "building": 10,
+  "window": 2,
+  "title": "Branch stats",
+  "keywords": [
+   "branch stats",
+   "branch wise",
+   "average package",
+   "stats"
+  ],
+  "text": "Branch stats (Placement · CRPC): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Branch stats"
+ },
+ {
+  "id": "b12-about",
+  "agent": "campus",
+  "building": 11,
+  "window": 0,
+  "title": "Playground",
+  "keywords": [
+   "playground",
+   "ground",
+   "sports",
+   "cricket",
+   "football"
+  ],
+  "text": "Playground covers locations, sports, timings. Find it on the skyline as building 12.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b12-w1",
+  "agent": "campus",
+  "building": 11,
+  "window": 0,
+  "title": "Locations",
+  "keywords": [
+   "location",
+   "kahan",
+   "where",
+   "ground"
+  ],
+  "text": "Locations (Playground): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Locations"
+ },
+ {
+  "id": "b12-w2",
+  "agent": "campus",
+  "building": 11,
+  "window": 1,
+  "title": "Sports",
+  "keywords": [
+   "sports",
+   "cricket",
+   "football",
+   "basketball",
+   "khel",
+   "खेल"
+  ],
+  "text": "Sports (Playground): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Sports"
+ },
+ {
+  "id": "b12-w3",
+  "agent": "campus",
+  "building": 11,
+  "window": 2,
+  "title": "Timings",
+  "keywords": [
+   "playground timing",
+   "ground timing"
+  ],
+  "text": "Timings (Playground): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Timings"
+ },
+ {
+  "id": "b13-about",
+  "agent": "campus",
+  "building": 12,
+  "window": 0,
+  "title": "MPC",
+  "keywords": [
+   "mpc",
+   "doctor",
+   "medical",
+   "shop",
+   "canteen"
+  ],
+  "text": "MPC covers doctor, shops, games. Find it on the skyline as building 13.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b13-w1",
+  "agent": "campus",
+  "building": 12,
+  "window": 0,
+  "title": "Doctor schedule",
+  "keywords": [
+   "doctor",
+   "medical",
+   "health",
+   "clinic",
+   "dawai"
+  ],
+  "text": "Doctor schedule (MPC): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Doctor schedule"
+ },
+ {
+  "id": "b13-w2",
+  "agent": "campus",
+  "building": 12,
+  "window": 1,
+  "title": "Availability",
+  "keywords": [
+   "availability",
+   "shop",
+   "store",
+   "canteen",
+   "games"
+  ],
+  "text": "Availability (MPC): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Availability"
+ },
+ {
+  "id": "b13-w3",
+  "agent": "campus",
+  "building": 12,
+  "window": 2,
+  "title": "Sports gear",
+  "keywords": [
+   "gear",
+   "equipment",
+   "bat",
+   "ball"
+  ],
+  "text": "Sports gear (MPC): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Sports gear"
+ },
+ {
+  "id": "b14-about",
+  "agent": "campus",
+  "building": 13,
+  "window": 0,
+  "title": "Library",
+  "keywords": [
+   "library",
+   "books",
+   "reading"
+  ],
+  "text": "Library covers timings, rules, e-resources. Find it on the skyline as building 14.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b14-w1",
+  "agent": "campus",
+  "building": 13,
+  "window": 0,
+  "title": "Library timings",
+  "keywords": [
+   "library timing",
+   "library timings",
+   "library open",
+   "library time"
+  ],
+  "text": "Library timings (Library): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Library timings"
+ },
+ {
+  "id": "b14-w2",
+  "agent": "campus",
+  "building": 13,
+  "window": 1,
+  "title": "Rules",
+  "keywords": [
+   "library rules",
+   "fine",
+   "issue",
+   "borrow"
+  ],
+  "text": "Rules (Library): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Rules"
+ },
+ {
+  "id": "b14-w3",
+  "agent": "campus",
+  "building": 13,
+  "window": 2,
+  "title": "E-resources",
+  "keywords": [
+   "e-resources",
+   "ebook",
+   "ebooks",
+   "journal",
+   "journals",
+   "nptel",
+   "digital library"
+  ],
+  "text": "E-resources (Library): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#E-resources"
+ },
+ {
+  "id": "b15-about",
+  "agent": "campus",
+  "building": 14,
+  "window": 0,
+  "title": "Hostels",
+  "keywords": [
+   "hostel",
+   "hostels",
+   "warden",
+   "mess",
+   "room"
+  ],
+  "text": "Hostels covers fees, timings and menu. Find it on the skyline as building 15.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b15-w1",
+  "agent": "campus",
+  "building": 14,
+  "window": 0,
+  "title": "Hostel fees",
+  "keywords": [
+   "hostel fee",
+   "hostel fees",
+   "room rent",
+   "hostel charges"
+  ],
+  "text": "Hostel fees (Hostels): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Hostel fees"
+ },
+ {
+  "id": "b15-w2",
+  "agent": "campus",
+  "building": 14,
+  "window": 1,
+  "title": "In / out timings",
+  "keywords": [
+   "hostel timing",
+   "hostel timings",
+   "curfew",
+   "in out",
+   "gate timing"
+  ],
+  "text": "In / out timings (Hostels): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#In / out timings"
+ },
+ {
+  "id": "b15-w3",
+  "agent": "campus",
+  "building": 14,
+  "window": 2,
+  "title": "Mess menu",
+  "keywords": [
+   "mess",
+   "menu",
+   "food",
+   "khana",
+   "खाना"
+  ],
+  "text": "Mess menu (Hostels): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Mess menu"
+ },
+ {
+  "id": "b16-about",
+  "agent": "portal",
+  "building": 15,
+  "window": 0,
+  "title": "Entry Gate · Student Portal",
+  "keywords": [
+   "gate",
+   "entry",
+   "portal",
+   "student portal",
+   "login"
+  ],
+  "text": "Entry Gate · Student Portal covers student portal sign-in. Find it on the skyline as building 16.",
+  "source": "buildings.json"
+ },
+ {
+  "id": "b16-w1",
+  "agent": "portal",
+  "building": 15,
+  "window": 0,
+  "title": "Login & attendance",
+  "keywords": [
+   "login",
+   "attendance",
+   "present",
+   "my attendance",
+   "हाजिरी"
+  ],
+  "text": "Login & attendance (Entry Gate · Student Portal): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Login & attendance"
+ },
+ {
+  "id": "b16-w2",
+  "agent": "portal",
+  "building": 15,
+  "window": 1,
+  "title": "Registered courses",
+  "keywords": [
+   "registered courses",
+   "my courses",
+   "enrolled"
+  ],
+  "text": "Registered courses (Entry Gate · Student Portal): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Registered courses"
+ },
+ {
+  "id": "b16-w3",
+  "agent": "portal",
+  "building": 15,
+  "window": 2,
+  "title": "Fees due",
+  "keywords": [
+   "fees due",
+   "due",
+   "pending",
+   "balance",
+   "my fees"
+  ],
+  "text": "Fees due (Entry Gate · Student Portal): Demo information. Official details are not loaded yet. Verify with the college office.",
+  "source": "docs.json#Fees due"
+ }
+]
